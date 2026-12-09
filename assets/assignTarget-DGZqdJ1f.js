@@ -1,0 +1,1 @@
+import{aW as c,aN as o}from"./content-D6tYYT41.js";const t="place:",n=a=>t+a,e=a=>a.startsWith(t),l=a=>e(a)?o(a.slice(t.length)):void 0;function p(a){const s=l(a);return s?`Eksploro: ${s.name}`:e(a)?"":c(a)}export{l as a,e as i,n as p,p as t};
